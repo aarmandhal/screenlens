@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ScreenLens.App/ScreenLens.App.csproj" />
+    <Project Path="src/ScreenLens.Core/ScreenLens.Core.csproj" />
+    <Project Path="src/ScreenLens.Data/ScreenLens.Data.csproj" />
+    <Project Path="src/ScreenLens.Ml/ScreenLens.Ml.csproj" />
+    <Project Path="src/ScreenLens.Platform.MacOS/ScreenLens.Platform.MacOS.csproj" />
+    <Project Path="src/ScreenLens.Platform.Windows/ScreenLens.Platform.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ScreenLens.Core.Tests/ScreenLens.Core.Tests.csproj" />
+    <Project Path="tests/ScreenLens.Integration.Tests/ScreenLens.Integration.Tests.csproj" />
+  </Folder>
+</Solution>
