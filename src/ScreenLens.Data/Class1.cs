@@ -1,4 +1,4 @@
-﻿namespace ScreenLens.Data;
+namespace ScreenLens.Data;
 
 public class Class1
 {

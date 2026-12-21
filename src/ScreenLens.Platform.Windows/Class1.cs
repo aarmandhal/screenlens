@@ -1,4 +1,4 @@
-﻿namespace ScreenLens.Platform.Windows;
+namespace ScreenLens.Platform.Windows;
 
 public class Class1
 {

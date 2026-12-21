@@ -1,4 +1,4 @@
-﻿namespace ScreenLens.Core.Tests;
+namespace ScreenLens.Core.Tests;
 
 public class UnitTest1
 {
