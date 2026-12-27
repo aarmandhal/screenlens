@@ -1,0 +1,21 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="spikes.MainWindow"
+        Title="spikes"
+        Background="Transparent"
+        TransparencyLevelHint="Transparent"
+        Width="500" 
+        Height="150"
+        Topmost="True"
+        WindowDecorations="None">
+        <Border Background="#AA000000" CornerRadius="12" Padding="20">
+            <TextBlock Text="Semi-transparent overlay" 
+                    FontSize="20"     
+                    Foreground="White" 
+                    HorizontalAlignment="Center" 
+                    VerticalAlignment="Center"/>
+        </Border>
+</Window>
