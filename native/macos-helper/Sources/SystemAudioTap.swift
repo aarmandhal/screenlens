@@ -56,17 +56,12 @@ final class SystemAudioTap {
 
         // 4. A tap can't be read directly. Wrap it in a virtual "aggregate"
         //    device, with the real output device providing the timing clock.
-        let outputUID = try defaultOutputUID()
         let settings: [String: Any] = [
             kAudioAggregateDeviceNameKey: "ScreenLens Tap",
             kAudioAggregateDeviceUIDKey: UUID().uuidString,
-            kAudioAggregateDeviceMainSubDeviceKey: outputUID,
             kAudioAggregateDeviceIsPrivateKey: true,
             kAudioAggregateDeviceIsStackedKey: false,
             kAudioAggregateDeviceTapAutoStartKey: true,
-            kAudioAggregateDeviceSubDeviceListKey: [
-                [kAudioSubDeviceUIDKey: outputUID]
-            ],
             kAudioAggregateDeviceTapListKey: [
                 [
                     kAudioSubTapUIDKey: description.uuid.uuidString,
